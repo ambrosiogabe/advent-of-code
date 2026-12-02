@@ -1,0 +1,10 @@
+{
+	"permissions": {
+		"default": {
+			"read": true
+		}
+	},
+	"tasks": {
+		"start:1": "deno run -P puzzle_01.ts"
+	}
+}
